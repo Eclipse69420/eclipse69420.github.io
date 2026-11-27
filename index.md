@@ -32,7 +32,7 @@ A ComfyUI video workflow pack, a reverse-engineer-and-remix prompt method, and t
 ### 已公开案例
 
 - Pavo 单人定妆镜头：已锁定（2026-11-06，8 秒 720p 脸全程稳定）；双人版在跑，三人版待重跑。
-- 漫剧 EP1 v6：已公开案例，https://youtu.be/sz0ahhPtKGI
+- 漫剧 EP1 v6：已公开案例，https://raw.githubusercontent.com/Eclipse69420/eclipse69420.github.io/main/benchmarks/image-to-video/Release_shellback.zip
 
 ### 配套资产
 
@@ -40,7 +40,7 @@ A ComfyUI video workflow pack, a reverse-engineer-and-remix prompt method, and t
 - 提示词库：video-refs/prompts/（已逆向出的提示词）
 - 工具：视频搜索下载器 v1.4、视频库生成器 build-video-library.ps1、find-videos.ps1
 - 素材库：video-refs/（clips/ 参考视频 + prompts/ + links.md）
-- 案例：EP1 v6（已公开，https://youtu.be/sz0ahhPtKGI）
+- 案例：EP1 v6（已公开，https://raw.githubusercontent.com/Eclipse69420/eclipse69420.github.io/main/benchmarks/image-to-video/Release_shellback.zip）
 - 两把刀：Antigravity CLI（已装，Windows 上已登录，Google AI Pro）、rea-video（已审计 CAUTION，未安装）
 
 ### 案例库与方法/模板笔记
